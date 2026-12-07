@@ -1,0 +1,95 @@
+RECIPE IDEA FINDER
+
+1. INTRODUCTION
+
+Recipe Idea Finder is a simple application developed using the C programming language. It helps users find recipes based on the ingredients available at home.
+
+Users can enter the ingredients they have, and the system suggests suitable recipes. It saves time and helps users discover new dishes without purchasing additional ingredients.
+
+2. OBJECTIVES
+
+- To help users find recipes easily.
+- To reduce food waste.
+- To suggest dishes based on available ingredients.
+- To provide simple cooking instructions.
+- To make recipe searching faster and easier.
+
+3. PROBLEM STATEMENT
+
+Many people have ingredients at home but do not know what dishes they can prepare with them. Searching for recipes manually takes time.
+
+The Recipe Idea Finder solves this problem by suggesting recipes according to the ingredients entered by the user.
+
+4. PROPOSED SYSTEM
+
+The proposed system allows users to:
+
+1. Enter available ingredients.
+2. Search for matching recipes.
+3. View recipe names.
+4. Display required ingredients.
+5. Read cooking instructions.
+6. Exit the application.
+
+5. SOFTWARE REQUIREMENTS
+
+Requirements| Description
+Programming Language| C
+Compiler| GCC / Code::Blocks
+Operating System| Windows / Linux
+Editor| VS Code
+Application Type| Console-based
+
+6. HARDWARE REQUIREMENTS
+
+- Computer or laptop
+- Minimum 4 GB RAM
+- Keyboard
+- Monitor
+- Basic processor
+
+7. MODULES
+
+Module 1: User Input
+
+Collect ingredients from the user.
+
+Module 2: Recipe Database
+
+Store recipe names and their ingredients.
+
+Module 3: Recipe Searching
+
+Compare the user's ingredients with stored recipes.
+
+Module 4: Recipe Suggestion
+
+Display matching recipe ideas.
+
+Module 5: Recipe Details
+
+Display ingredients and preparation instructions.
+
+8. SYSTEM FLOWCHART
+
+START
+
+↓
+
+Enter Available Ingredients
+
+↓
+
+Search Recipe Database
+
+↓
+
+Check Matching Ingredients
+
+↓
+
+Display Suggested Recipes
+
+↓
+
+STOP
